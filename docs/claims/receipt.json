@@ -1,9 +1,9 @@
 {
  "schema": "souba-claims-receipt-v0",
- "recomputed_at": "2026-11-30T19:27:53Z",
+ "recomputed_at": "2026-12-07T19:52:31Z",
  "where": {
   "repository": "kuangmi-bit/conduct-witness",
-  "run_url": "https://github.com/kuangmi-bit/conduct-witness/actions/runs/46495460308"
+  "run_url": "https://github.com/kuangmi-bit/conduct-witness/actions/runs/47904548119"
  },
  "index": "https://shield.the-horizons-innovation.com/evidence/claims/index.json",
  "dataset_version": "2.3.0",
